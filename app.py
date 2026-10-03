@@ -1,10 +1,15 @@
+#головний модуль сервера
 from flask import Flask, render_template
 
 app = Flask(__name__)
 
+#головна сторінка
 @app.route('/')
 def index():
     return render_template('index.html')
+
+
+# Маршрут реєстрації
 
 @app.route('/register')
 def register():
