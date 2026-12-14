@@ -5,7 +5,7 @@ from flask import Flask, render_template, request, redirect, url_for, g, session
 app = Flask(__name__)
 app.secret_key = 'super-secret-key-for-pet-project'
 app.config['DATABASE'] = 'app.db'
-
+# Підключення до бази даних SQLite
 def get_db():
     if 'db' not in g:
         g.db = sqlite3.connect(app.config['DATABASE'])
